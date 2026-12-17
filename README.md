@@ -8,32 +8,56 @@
   <img src="./assets/intro.svg" width="460" alt="Responsive interfaces, Django and PHP backends, Linux VPS deployments" />
 </p>
 
-I'm **Harsh Pandey**, a full stack developer with **3+ years** of experience building web apps for clients.
+I'm **Harsh Pandey**, a full stack web developer with **3+ years** of client experience.<br />
+I build responsive web apps with **Django, PHP and MySQL** and deploy them on **Linux**.
+
+[**Contact me ↗**](https://linkedin.com/in/harsh-pandey) &nbsp; · &nbsp; [**Python demo ↗**](./examples/send_once.py)
 
 </div>
 
 “Works on my machine” is a great start. Unfortunately, my laptop has a lid, and sometimes I close it.
 
-That’s why I stick around for deployment. I build responsive interfaces, write the backend in **Django or PHP**, and configure the Linux server, DNS and SSL so clients can actually use what I’ve built.
+That’s why I stay involved through launch. I handle the interface, backend and database, then set up hosting, DNS, SSL and email so clients can use the app on their own domain.
 
-## <img src="./assets/build.svg" width="27" align="center" alt="" /> Behind the Send button
+## <img src="./assets/build.svg" width="27" align="center" alt="" /> Two clicks, one message
 
-Take a contact form. The visitor sees one button. Here’s what I want to happen after the click.
+You send a message. The server saves it, but your connection drops before the confirmation arrives. You tap **Send** again. Should your one complaint about a broken button turn into two support requests?
 
-<p><img src="./assets/send.svg" width="100%" alt="A message travels from the form through server-side validation and database storage before the visitor sees a confirmation." /></p>
-
-I validate the input on the server and save the message before showing “Sent”. If the save fails, I want the visitor to keep their draft. Nobody should have to write the same heartfelt complaint twice.
+<p><img src="./assets/send.svg" width="100%" alt="A form submission is validated and saved before the browser gets a confirmation." /></p>
 
 <details>
-<summary><b>What happens if someone double-clicks?</b></summary>
+<summary><b>Would disabling the button fix it?</b></summary>
 
-I’d disable the button while the request is in flight and give each submission a unique ID. A unique constraint in MySQL or SQLite can catch a retry even if the first response gets lost. Two clicks, one message.
+It helps with rapid clicks. It can’t tell the server whether a retry is a new message.
+
+I’d give each submission an ID and reuse it on retries. A unique database key lets the server recognise a repeat and confirm the original save. A new submission gets a fresh ID, even if the text is identical.
 
 </details>
 
-## <img src="./assets/projects.svg" width="27" align="center" alt="" /> Featured projects
+<details>
+<summary><b>Try the Python and SQLite demo</b></summary>
 
-<!-- Replace the line below with the project table when the links are ready.
+Run this from the repository root with Python 3. The database lives in memory, so there’s nothing to install or clean up.
+
+```sh
+python3 examples/send_once.py
+```
+
+```text
+First click: saved
+Retry: already saved
+Messages in the database: 1
+```
+
+Try changing the second request ID to `request-02`. You’ll get two saved messages.
+
+</details>
+
+[Source code →](./examples/send_once.py) &nbsp; · &nbsp; [All repositories →](https://github.com/lucifer01430?tab=repositories)
+
+<!-- Uncomment when the featured project links are ready.
+
+## <img src="./assets/projects.svg" width="27" align="center" alt="" /> Featured projects
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
@@ -42,8 +66,6 @@ I’d disable the button while the request is in flight and give each submission
 | [Project 03](PROJECT_03_URL) | PROJECT_03_DESCRIPTION | PROJECT_03_STACK |
 
 -->
-
-[Browse my public repositories →](https://github.com/lucifer01430?tab=repositories)
 
 <div align="center">
 
@@ -71,6 +93,9 @@ I’d disable the button while the request is in flight and give each submission
 </picture>
 
 ## <img src="./assets/connect.svg" width="27" align="center" alt="" /> Let's connect
+
+For a **role or client project**, send me a note on [LinkedIn](https://linkedin.com/in/harsh-pandey).<br />
+I also create videos on [YouTube](https://youtube.com/@DigitalDoze0143). You’ll find me there as **@DigitalDoze0143**.
 
 <a href="https://linkedin.com/in/harsh-pandey"><img src="./assets/linkedin.svg" height="33" alt="LinkedIn" /></a>
 <a href="https://instagram.com/lucifer__1430"><img src="./assets/instagram.svg" height="33" alt="Instagram" /></a>
