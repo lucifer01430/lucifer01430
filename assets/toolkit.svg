@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="514" height="71" viewBox="0 -7 514 71">
+  <title>Hostinger, KVM, cPanel, C, Apache NetBeans, Antigravity and Canva</title>
+  <defs>
+    <rect id="tile" width="64" height="64" rx="14"/>
+    <linearGradient id="a" x2="1" y2=".2">
+      <stop stop-color="#fd4144"/><stop offset=".28" stop-color="#ffb500"/><stop offset=".54" stop-color="#19b573"/><stop offset=".85" stop-color="#368aff"/><stop offset="1" stop-color="#864bff"/>
+    </linearGradient>
+    <linearGradient id="c" x2="1" y2="1"><stop stop-color="#00dac2"/><stop offset=".48" stop-color="#009fe5"/><stop offset="1" stop-color="#8434ed"/></linearGradient>
+  </defs>
+  <g fill="white">
+    <use xlink:href="#tile" fill="#673de6"/>
+    <path d="M12 9l10 5v11h20V10l10 5v18H22l-10-6zm0 22 10 6h30v18l-10-5v-6H22v11l-10-5z"/>
+    <g transform="translate(75)">
+      <use xlink:href="#tile" fill="#244065"/>
+      <g stroke="#7cdbff" stroke-width="2.6" fill="none"><rect x="11" y="11" width="42" height="27" rx="4"/><path d="M18 18l6 6-6 6m10 0h10"/></g>
+      <text x="32" y="55" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="bold">KVM</text>
+    </g>
+    <g transform="translate(150)">
+      <use xlink:href="#tile" fill="#ff6c2c"/>
+      <path transform="translate(9 17) skewX(-14)" fill-rule="evenodd" d="M20 4h-6a12 12 0 0 0 0 24h6v-7h-6a5 5 0 0 1 0-10h6zm4 27V4h15a10 10 0 0 1 0 20h-6v-7h6a3 3 0 0 0 0-6h-8v20z"/>
+    </g>
+    <g transform="translate(225)">
+      <use xlink:href="#tile" fill="#273248"/>
+      <path fill="#659bd3" d="M32 5 56 18v28L32 59 8 46V18Z"/><path fill="#00549d" d="M8 46l48-28v28L32 59Z"/>
+      <path stroke="white" stroke-width="8" fill="none" d="M44 25a14 14 0 1 0 0 14"/>
+    </g>
+    <g transform="translate(300)">
+      <use xlink:href="#tile" fill="#eff4fc"/>
+      <path fill="#ed383d" d="M32 4 56 18 32 32 8 18Z"/><path fill="#9ad542" d="M8 18 32 32v28L8 46Z"/><path fill="#1a90e6" d="M56 18 32 32v28l24-14Z"/>
+      <path d="M32 16 46 24 32 32 18 24Z"/><path fill="#c4d3e7" d="M18 24 32 32v16L18 40Z"/><path fill="#7fa4cb" d="M46 24 32 32v16l14-8Z"/>
+    </g>
+    <g transform="translate(375)">
+      <use xlink:href="#tile" fill="#192237"/>
+      <path d="M10 47C24 47 20 15 32 15S40 47 54 47" fill="none" stroke="url(#a)" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(450)">
+      <use xlink:href="#tile" fill="url(#c)"/>
+      <text x="30" y="49" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="49">C</text>
+    </g>
+  </g>
+</svg>

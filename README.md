@@ -8,19 +8,28 @@
   <img src="./assets/intro.svg" width="460" alt="Responsive interfaces, Django and PHP backends, Linux VPS deployments" />
 </p>
 
-I'm **Harsh Pandey**. I've spent **3+ years** building and deploying web apps for clients.  
-I work on everything from responsive layouts to the Linux servers behind them.
+I'm **Harsh Pandey**, a full stack developer with **3+ years** of experience building web apps for clients.
 
 </div>
 
-## <img src="./assets/build.svg" width="27" align="center" alt="" /> What I build
+“Works on my machine” is a great start. Unfortunately, my laptop has a lid, and sometimes I close it.
 
-| Area | What I do |
-| :--- | :--- |
-| **Frontend** | Build responsive pages with HTML, CSS, Bootstrap, JavaScript and jQuery. |
-| **Backend** | Write application logic in Python with Django or in core PHP. |
-| **Databases** | Design tables and write queries in MySQL and SQLite. |
-| **Deployment** | Configure shared hosting or Linux VPS instances, including domains, DNS, SSL and email. |
+That’s why I stick around for deployment. I build responsive interfaces, write the backend in **Django or PHP**, and configure the Linux server, DNS and SSL so clients can actually use what I’ve built.
+
+## <img src="./assets/build.svg" width="27" align="center" alt="" /> Behind the Send button
+
+Take a contact form. The visitor sees one button. Here’s what I want to happen after the click.
+
+<p><img src="./assets/send.svg" width="100%" alt="A message travels from the form through server-side validation and database storage before the visitor sees a confirmation." /></p>
+
+I validate the input on the server and save the message before showing “Sent”. If the save fails, I want the visitor to keep their draft. Nobody should have to write the same heartfelt complaint twice.
+
+<details>
+<summary><b>What happens if someone double-clicks?</b></summary>
+
+I’d disable the button while the request is in flight and give each submission a unique ID. A unique constraint in MySQL or SQLite can catch a retry even if the first response gets lost. Two clicks, one message.
+
+</details>
 
 ## <img src="./assets/projects.svg" width="27" align="center" alt="" /> Featured projects
 
@@ -44,11 +53,9 @@ I work on everything from responsive layouts to the Linux servers behind them.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cdjango%2Cphp%2Cmysql%2Csqlite%2Clinux%2Cgit%2Chtml%2Ccss%2Cjs%2Cbootstrap%2Cjquery%2Cgithub%2Cvscode&amp;perline=7&amp;theme=dark" />
   <img src="https://skillicons.dev/icons?i=py%2Cdjango%2Cphp%2Cmysql%2Csqlite%2Clinux%2Cgit%2Chtml%2Ccss%2Cjs%2Cbootstrap%2Cjquery%2Cgithub%2Cvscode&amp;perline=7&amp;theme=light" width="450" alt="Python, Django, PHP, MySQL, SQLite, Linux, Git, HTML, CSS, JavaScript, Bootstrap, jQuery, GitHub and VS Code" />
-</picture>
+</picture><br />
+<img src="./assets/toolkit.svg" width="450" alt="Hostinger, KVM, cPanel, C, Apache NetBeans, Antigravity and Canva" />
 </p>
-
-**Hosting** · Hostinger · KVM · cPanel  
-**Also in my toolkit** · C · Apache NetBeans · Antigravity · Canva
 
 ## <img src="./assets/activity.svg" width="27" align="center" alt="" /> GitHub activity
 

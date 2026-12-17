@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="172" viewBox="0 0 840 172" role="img">
+  <title>From a form submission to a saved message and confirmation</title>
+  <style>
+    text { font: bold 21px Arial,sans-serif; fill:#142858; text-anchor:middle }
+    .packet { animation: send 5s ease-in-out infinite }
+    @keyframes send {
+      0%,10% { transform:translateX(0) }
+      30%,38% { transform:translateX(210px) }
+      58%,66% { transform:translateX(420px) }
+      86%,100% { transform:translateX(630px) }
+    }
+    @media (prefers-reduced-motion: reduce) { .packet {display:none} }
+  </style>
+  <rect x="1" y="1" width="838" height="170" rx="20" fill="#f7faff" stroke="#ccddff" stroke-width="2"/>
+  <path d="M105 69H735" stroke="#acc5ff" stroke-width="3" stroke-dasharray="6 5"/>
+  <g class="packet" transform="translate(0 0)">
+    <rect x="90" y="58" width="30" height="22" rx="5" fill="#fc8816"/>
+    <path d="M93 61l12 10 12-10" fill="none" stroke="white" stroke-width="2.5"/>
+  </g>
+  <g fill="#2457ed">
+    <circle cx="105" cy="69" r="39"/><circle cx="315" cy="69" r="39"/><circle cx="525" cy="69" r="39"/><circle cx="735" cy="69" r="39" fill="#008460"/>
+  </g>
+  <g fill="none" stroke="white" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.8">
+    <path d="M84 68l42-20-15 42-8-16Zm19 6 23-26"/>
+    <path d="M304 57l-12 12 12 12m22-24 12 12-12 12m-7-30-8 36"/>
+    <ellipse cx="525" cy="55" rx="19" ry="7"/><path d="M506 55v28a19 7 0 0 0 38 0V55m-38 14a19 7 0 0 0 38 0"/>
+    <path d="M716 69l13 13 25-27" stroke-width="6"/>
+  </g>
+  <text x="105" y="143">Send</text><text x="315" y="143">Validate</text><text x="525" y="143">Save</text><text x="735" y="143">Confirm</text>
+</svg>
