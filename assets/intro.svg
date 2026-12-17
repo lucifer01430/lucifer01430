@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="46" viewBox="0 0 520 46" role="img" aria-label="Responsive interfaces, Django and PHP backends, Linux VPS deployments">
+  <style>
+    text { font: bold 25px "SFMono-Regular", Consolas, "Liberation Mono", monospace; fill: #2155d4; text-anchor: middle }
+    .type { animation: type 12s steps(24,end) infinite; clip-path: inset(0 80px 0 80px) view-box }
+    .b { animation-delay: -8s }
+    .c { animation-delay: -4s }
+    @keyframes type {
+      0%, 17% { clip-path: inset(0 80px 0 80px) view-box }
+      25%, 92% { clip-path: inset(0 440px 0 80px) view-box }
+      100% { clip-path: inset(0 80px 0 80px) view-box }
+    }
+    @media (prefers-color-scheme: dark) { text { fill: #83afff } }
+    @media (prefers-reduced-motion: reduce) { .type { animation: none } .b,.c { display: none } }
+  </style>
+  <text x="260" y="32" class="type"><tspan fill="#f38a20">&gt; </tspan>Responsive interfaces_</text>
+  <text x="260" y="32" class="type b"><tspan fill="#f38a20">&gt; </tspan>Django &amp; PHP backends_</text>
+  <text x="260" y="32" class="type c"><tspan fill="#f38a20">&gt; </tspan>Linux VPS deployments_</text>
+</svg>

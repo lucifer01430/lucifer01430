@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1040" height="96" viewBox="0 0 1040 96" aria-hidden="true">
+  <defs>
+    <path id="tide" d="M0 32c180 -44 340 -44 520 0s340 44 520 0 340 -44 520 0 340 44 520 0v110H0Z"/>
+    <linearGradient id="blue" x2="0" y2="1"><stop stop-color="#307aff"/><stop offset="1" stop-color="#1534b1"/></linearGradient>
+    <clipPath id="edge"><rect width="1040" height="96" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .wave { animation: drift 17s linear infinite }
+    .back { animation-duration: 23s; animation-direction: reverse }
+    .mid { animation-duration: 13s; animation-delay: -6s }
+    @keyframes drift { to { transform: translateX(-1040px) } }
+    @media (prefers-reduced-motion: reduce) { .wave { animation-play-state: paused } }
+  </style>
+  <g clip-path="url(#edge)">
+    <use class="wave back" xlink:href="#tide" y="5" fill="#89b4ff" opacity=".4"/>
+    <use class="wave mid" xlink:href="#tide" y="13" fill="#548afd" opacity=".75"/>
+    <use class="wave" xlink:href="#tide" y="24" fill="url(#blue)"/>
+  </g>
+</svg>
