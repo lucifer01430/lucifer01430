@@ -9,11 +9,31 @@
 </p>
 
 I'm **Harsh Pandey**, a full stack web developer with **3+ years** of client experience.<br />
-I build responsive web apps with **Django, PHP and MySQL** and deploy them on **Linux**.
+I build SaaS products with **Next.js and TypeScript**, develop **Django and PHP** apps, and deploy on **Linux**.
 
 <a href="https://lucifer01430.github.io/Portfolio" target="_blank" rel="noopener noreferrer"><strong>Portfolio ↗</strong></a> · <a href="https://www.linkedin.com/in/harshpandey0143/" target="_blank" rel="noopener noreferrer"><strong>LinkedIn ↗</strong></a> · <a href="./examples/send_once.py" target="_blank" rel="noopener noreferrer"><strong>Python demo ↗</strong></a>
 
 </div>
+
+## <img src="./assets/projects.svg" width="27" align="center" alt="" /> Featured projects
+
+| Project | What I built |
+| :--- | :--- |
+| <a href="https://gympulse.cloud/" target="_blank" rel="noopener noreferrer"><strong>GymPulse</strong></a><br />Early access | A multi-tenant SaaS app for gym owners to manage memberships, check-ins and payments across branches.<br />`TypeScript` `Next.js` `React` `PostgreSQL` |
+| <a href="https://stackshooter.com/smart-hub/" target="_blank" rel="noopener noreferrer"><strong>SmartHub</strong></a><br />Live | A free business page builder for <a href="https://stackshooter.com/" target="_blank" rel="noopener noreferrer">StackShooter</a>, my web studio. Paid plans add five themes, digital business cards, short links and custom QR codes.<br />`Python` `Django` `SQLite` `JavaScript` |
+| <a href="https://stackstay.stackshooter.com/" target="_blank" rel="noopener noreferrer"><strong>StackStay</strong></a><br />Frontend demo | A prototype for PG and hostel owners to explore rent collection, attendance and meal plans.<br />`HTML` `CSS` `JavaScript` |
+
+**Team project · <a href="https://theaviyaan.com/" target="_blank" rel="noopener noreferrer">The Aviyaan ↗</a>**<br />
+I customised a purchased theme for the resort, built its blog management system in Django and now help maintain the backend.
+
+<details>
+<summary><b>More client work and tools</b></summary>
+
+- **<a href="https://venues.theaviyaan.com/" target="_blank" rel="noopener noreferrer">Aviyaan Showcase</a>** — I worked on the frontend for the resort’s venue gallery.
+- **<a href="https://spmnc.in/" target="_blank" rel="noopener noreferrer">SPM Nursing</a>, <a href="https://www.spmhospitals.in/" target="_blank" rel="noopener noreferrer">SPM Hospitals</a> and <a href="https://www.shriklshastrisamaraksansthan.com/" target="_blank" rel="noopener noreferrer">KLS</a>** — I updated existing interfaces, improved page titles and metadata for search, and tested data entry alongside the backend developer.
+- **QR Management Suite** — I built a PHP tool for creating QR codes that link to PDFs and web pages. Access requires a login.
+
+</details>
 
 “Works on my machine” is a great start. Unfortunately, my laptop has a lid, and sometimes I close it.
 
@@ -55,18 +75,6 @@ Try changing the second request ID to `request-02`. You’ll get two saved messa
 
 <a href="./examples/send_once.py" target="_blank" rel="noopener noreferrer">Source code →</a> &nbsp; · &nbsp; <a href="https://github.com/lucifer01430?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories →</a>
 
-<!-- Uncomment when the featured project links are ready.
-
-## <img src="./assets/projects.svg" width="27" align="center" alt="" /> Featured projects
-
-| Project | What it does | Stack |
-| :--- | :--- | :--- |
-| <a href="PROJECT_01_URL" target="_blank" rel="noopener noreferrer">Project 01</a> | PROJECT_01_DESCRIPTION | PROJECT_01_STACK |
-| <a href="PROJECT_02_URL" target="_blank" rel="noopener noreferrer">Project 02</a> | PROJECT_02_DESCRIPTION | PROJECT_02_STACK |
-| <a href="PROJECT_03_URL" target="_blank" rel="noopener noreferrer">Project 03</a> | PROJECT_03_DESCRIPTION | PROJECT_03_STACK |
-
--->
-
 <div align="center">
 
 ## <img src="./assets/stack.svg" width="27" align="center" alt="" /> Tech stack
@@ -76,7 +84,11 @@ Try changing the second request ID to `request-02`. You’ll get two saved messa
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cdjango%2Cphp%2Cmysql%2Csqlite%2Clinux%2Cgit%2Chtml%2Ccss%2Cjs%2Cbootstrap%2Cjquery%2Cgithub%2Cvscode&amp;perline=7&amp;theme=dark" />
   <img src="https://skillicons.dev/icons?i=py%2Cdjango%2Cphp%2Cmysql%2Csqlite%2Clinux%2Cgit%2Chtml%2Ccss%2Cjs%2Cbootstrap%2Cjquery%2Cgithub%2Cvscode&amp;perline=7&amp;theme=light" width="450" alt="Python, Django, PHP, MySQL, SQLite, Linux, Git, HTML, CSS, JavaScript, Bootstrap, jQuery, GitHub and VS Code" />
 </picture><br />
-<img src="./assets/toolkit.svg" width="450" alt="Hostinger, KVM, cPanel, C, Apache NetBeans, Antigravity and Canva" />
+<img src="./assets/toolkit.svg" width="450" alt="Hostinger, KVM, cPanel, C, Apache NetBeans, Antigravity and Canva" /><br />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs%2Creact%2Cpostgres&amp;theme=dark" />
+  <img src="https://skillicons.dev/icons?i=ts%2Cnextjs%2Creact%2Cpostgres&amp;theme=light" width="253" alt="TypeScript, Next.js, React and PostgreSQL" />
+</picture>
 </p>
 
 ## <img src="./assets/activity.svg" width="27" align="center" alt="" /> GitHub stats & contribution activity
