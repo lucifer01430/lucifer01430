@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="201" viewBox="0 0 390 201">
+<title>1,332 contributions in 2026</title>
+<rect x=".5" y=".5" width="389" height="200" rx="14" fill="white" stroke="#cdddf9"/>
+<g font-family="Arial,sans-serif" fill="#192c51">
+<text x="22" y="35" font-size="19" font-weight="bold" fill="#204ed4">GitHub contributions</text>
+<rect x="307" y="14" width="61" height="29" rx="9" fill="#edf3ff"/>
+<text x="337" y="34" font-size="16" font-weight="bold" fill="#204ed4" text-anchor="middle">2026</text>
+<text x="20" y="87" font-size="46" font-weight="bold">1,332</text>
+<rect x="21" y="154" width="18" height="4" rx="3" fill="#80aaff"/><text x="30" y="178" font-size="11" text-anchor="middle">Jan</text>
+<rect x="51" y="155" width="18" height="3" rx="3" fill="#80aaff"/><text x="60" y="178" font-size="11" text-anchor="middle">Feb</text>
+<rect x="81" y="155" width="18" height="3" rx="3" fill="#80aaff"/><text x="90" y="178" font-size="11" text-anchor="middle">Mar</text>
+<rect x="111" y="148" width="18" height="10" rx="3" fill="#80aaff"/><text x="120" y="178" font-size="11" text-anchor="middle">Apr</text>
+<rect x="141" y="151" width="18" height="7" rx="3" fill="#80aaff"/><text x="150" y="178" font-size="11" text-anchor="middle">May</text>
+<rect x="171" y="123" width="18" height="35" rx="3" fill="#80aaff"/><text x="180" y="178" font-size="11" text-anchor="middle">Jun</text>
+<rect x="201" y="104" width="18" height="54" rx="3" fill="#2457ed"/><text x="210" y="178" font-size="11" text-anchor="middle">Jul</text>
+<rect x="231" y="122" width="18" height="36" rx="3" fill="#80aaff"/><text x="240" y="178" font-size="11" text-anchor="middle">Aug</text>
+<rect x="261" y="132" width="18" height="26" rx="3" fill="#80aaff"/><text x="270" y="178" font-size="11" text-anchor="middle">Sep</text>
+<rect x="291" y="130" width="18" height="28" rx="3" fill="#80aaff"/><text x="300" y="178" font-size="11" text-anchor="middle">Oct</text>
+<rect x="321" y="142" width="18" height="16" rx="3" fill="#80aaff"/><text x="330" y="178" font-size="11" text-anchor="middle">Nov</text>
+<rect x="351" y="149" width="18" height="9" rx="3" fill="#80aaff"/><text x="360" y="178" font-size="11" text-anchor="middle">Dec</text>
+</g></svg>
