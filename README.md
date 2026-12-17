@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/lucifer01430?tab=repositories">
+<a href="https://lucifer01430.github.io/Portfolio">
   <img src="./assets/harsh-lanyard.svg" width="100%" alt="Harsh Pandey · Full Stack Web Developer · @lucifer01430" />
 </a>
 
@@ -11,7 +11,7 @@
 I'm **Harsh Pandey**, a full stack web developer with **3+ years** of client experience.<br />
 I build responsive web apps with **Django, PHP and MySQL** and deploy them on **Linux**.
 
-[**Contact me ↗**](https://linkedin.com/in/harsh-pandey) &nbsp; · &nbsp; [**Python demo ↗**](./examples/send_once.py)
+[**Portfolio ↗**](https://lucifer01430.github.io/Portfolio) · [**LinkedIn ↗**](https://www.linkedin.com/in/harshpandey0143/) · [**Python demo ↗**](./examples/send_once.py)
 
 </div>
 
@@ -94,12 +94,12 @@ Try changing the second request ID to `request-02`. You’ll get two saved messa
 
 ## <img src="./assets/connect.svg" width="27" align="center" alt="" /> Let's connect
 
-For a **role or client project**, send me a note on [LinkedIn](https://linkedin.com/in/harsh-pandey).<br />
-I also create videos on [YouTube](https://youtube.com/@DigitalDoze0143). You’ll find me there as **@DigitalDoze0143**.
+For a **role or client project**, send me a note on [LinkedIn](https://www.linkedin.com/in/harshpandey0143/).<br />
+I also make videos on YouTube as [**@sastadeveloper0143**](https://www.youtube.com/@sastadeveloper0143).
 
-<a href="https://linkedin.com/in/harsh-pandey"><img src="./assets/linkedin.svg" height="33" alt="LinkedIn" /></a>
-<a href="https://instagram.com/lucifer__1430"><img src="./assets/instagram.svg" height="33" alt="Instagram" /></a>
-<a href="https://youtube.com/@DigitalDoze0143"><img src="./assets/youtube.svg" height="33" alt="YouTube" /></a>
+<a href="https://www.linkedin.com/in/harshpandey0143/"><img src="./assets/linkedin.svg" height="33" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/sasta_developer0143"><img src="./assets/instagram.svg" height="33" alt="Instagram" /></a>
+<a href="https://www.youtube.com/@sastadeveloper0143"><img src="./assets/youtube.svg" height="33" alt="YouTube" /></a>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=lucifer01430&amp;label=Profile%20views&amp;color=2457eb&amp;style=flat-square" alt="Profile views" />
