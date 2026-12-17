@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://lucifer01430.github.io/Portfolio">
+<a href="https://lucifer01430.github.io/Portfolio" target="_blank" rel="noopener noreferrer">
   <img src="./assets/harsh-lanyard.svg" width="100%" alt="Harsh Pandey · Full Stack Web Developer · @lucifer01430" />
 </a>
 
@@ -11,7 +11,7 @@
 I'm **Harsh Pandey**, a full stack web developer with **3+ years** of client experience.<br />
 I build responsive web apps with **Django, PHP and MySQL** and deploy them on **Linux**.
 
-[**Portfolio ↗**](https://lucifer01430.github.io/Portfolio) · [**LinkedIn ↗**](https://www.linkedin.com/in/harshpandey0143/) · [**Python demo ↗**](./examples/send_once.py)
+<a href="https://lucifer01430.github.io/Portfolio" target="_blank" rel="noopener noreferrer"><strong>Portfolio ↗</strong></a> · <a href="https://www.linkedin.com/in/harshpandey0143/" target="_blank" rel="noopener noreferrer"><strong>LinkedIn ↗</strong></a> · <a href="./examples/send_once.py" target="_blank" rel="noopener noreferrer"><strong>Python demo ↗</strong></a>
 
 </div>
 
@@ -53,7 +53,7 @@ Try changing the second request ID to `request-02`. You’ll get two saved messa
 
 </details>
 
-[Source code →](./examples/send_once.py) &nbsp; · &nbsp; [All repositories →](https://github.com/lucifer01430?tab=repositories)
+<a href="./examples/send_once.py" target="_blank" rel="noopener noreferrer">Source code →</a> &nbsp; · &nbsp; <a href="https://github.com/lucifer01430?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories →</a>
 
 <!-- Uncomment when the featured project links are ready.
 
@@ -61,9 +61,9 @@ Try changing the second request ID to `request-02`. You’ll get two saved messa
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [Project 01](PROJECT_01_URL) | PROJECT_01_DESCRIPTION | PROJECT_01_STACK |
-| [Project 02](PROJECT_02_URL) | PROJECT_02_DESCRIPTION | PROJECT_02_STACK |
-| [Project 03](PROJECT_03_URL) | PROJECT_03_DESCRIPTION | PROJECT_03_STACK |
+| <a href="PROJECT_01_URL" target="_blank" rel="noopener noreferrer">Project 01</a> | PROJECT_01_DESCRIPTION | PROJECT_01_STACK |
+| <a href="PROJECT_02_URL" target="_blank" rel="noopener noreferrer">Project 02</a> | PROJECT_02_DESCRIPTION | PROJECT_02_STACK |
+| <a href="PROJECT_03_URL" target="_blank" rel="noopener noreferrer">Project 03</a> | PROJECT_03_DESCRIPTION | PROJECT_03_STACK |
 
 -->
 
@@ -86,7 +86,7 @@ Try changing the second request ID to `request-02`. You’ll get two saved messa
   <img src="https://streak-stats.demolab.com/?user=lucifer01430&amp;background=ffffff&amp;ring=2457ED&amp;fire=FF9021&amp;currStreakNum=192C51&amp;currStreakLabel=204ED4&amp;sideNums=192C51&amp;sideLabels=204ED4&amp;dates=465A80&amp;border=CDDDF9&amp;border_radius=14&amp;disable_animations=true" alt="All-time contributions, current streak and longest streak" width="420" />
 </p>
 
-<a href="https://github.com/lucifer01430?tab=overview#js-contribution-activity-description"><img src="https://raw.githubusercontent.com/lucifer01430/lucifer01430/profile-stats/contributions.svg" width="100%" alt="Verified calendar-year GitHub contributions and monthly activity" /></a>
+<a href="https://github.com/lucifer01430?tab=overview#js-contribution-activity-description" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/lucifer01430/lucifer01430/profile-stats/contributions.svg" width="100%" alt="Verified calendar-year GitHub contributions and monthly activity" /></a>
 
 <details>
 <summary>Most used languages</summary>
@@ -103,25 +103,25 @@ Try changing the second request ID to `request-02`. You’ll get two saved messa
 
 ## <img src="./assets/connect.svg" width="27" align="center" alt="" /> Let's connect
 
-Have a role or a web project in mind? [Send me a note](mailto:harshpandeylucifer@gmail.com).<br />
+Have a role or a web project in mind? <a href="mailto:harshpandeylucifer@gmail.com" target="_blank" rel="noopener noreferrer">Send me a note</a>.<br />
 I also make videos on YouTube as **@sastadeveloper0143**.
 
 <p>
-  <a href="https://lucifer01430.github.io/Portfolio"><img src="https://img.shields.io/badge/Portfolio-View%20work-2457ed?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&amp;labelColor=142858" alt="Portfolio — View work" /></a>
-  <a href="https://www.linkedin.com/in/harshpandey0143/"><img src="https://img.shields.io/badge/LinkedIn-Harsh%20Pandey-0967b9?style=for-the-badge&amp;labelColor=142858" alt="LinkedIn — Harsh Pandey" /></a>
-  <a href="mailto:harshpandeylucifer@gmail.com"><img src="https://img.shields.io/badge/Email-HarshPandeyLucifer%40gmail.com-007967?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=142858" alt="Email — harshpandeylucifer@gmail.com" /></a>
+  <a href="https://lucifer01430.github.io/Portfolio" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-View%20work-2457ed?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&amp;labelColor=142858" alt="Portfolio — View work" /></a>
+  <a href="https://www.linkedin.com/in/harshpandey0143/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Harsh%20Pandey-0967b9?style=for-the-badge&amp;labelColor=142858" alt="LinkedIn — Harsh Pandey" /></a>
+  <a href="mailto:harshpandeylucifer@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-HarshPandeyLucifer%40gmail.com-007967?style=for-the-badge&amp;logo=gmail&amp;logoColor=white&amp;labelColor=142858" alt="Email — harshpandeylucifer@gmail.com" /></a>
   <br />
-  <a href="https://www.youtube.com/@sastadeveloper0143"><img src="https://img.shields.io/badge/YouTube-SastaDeveloper0143-c82936?style=for-the-badge&amp;logo=youtube&amp;logoColor=white&amp;labelColor=142858" alt="YouTube — @sastadeveloper0143" /></a>
-  <a href="https://www.instagram.com/sasta_developer0143"><img src="https://img.shields.io/badge/Instagram-sasta__developer0143-833bb0?style=for-the-badge&amp;logo=instagram&amp;logoColor=white&amp;labelColor=142858" alt="Instagram — @sasta_developer0143" /></a>
+  <a href="https://www.youtube.com/@sastadeveloper0143" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/YouTube-SastaDeveloper0143-c82936?style=for-the-badge&amp;logo=youtube&amp;logoColor=white&amp;labelColor=142858" alt="YouTube — @sastadeveloper0143" /></a>
+  <a href="https://www.instagram.com/sasta_developer0143" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-sasta__developer0143-833bb0?style=for-the-badge&amp;logo=instagram&amp;logoColor=white&amp;labelColor=142858" alt="Instagram — @sasta_developer0143" /></a>
 </p>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=lucifer01430&amp;label=Profile%20views&amp;color=2457ed&amp;style=for-the-badge" alt="Profile views" />
-  <a href="https://github.com/lucifer01430?tab=followers"><img src="https://img.shields.io/github/followers/lucifer01430?style=for-the-badge&amp;color=2457ed&amp;labelColor=142858" alt="GitHub followers" /></a>
-  <a href="https://github.com/lucifer01430?tab=repositories&amp;sort=stargazers"><img src="https://img.shields.io/github/stars/lucifer01430?style=for-the-badge&amp;color=ff982b&amp;labelColor=142858" alt="Stars earned across public repositories" /></a>
+  <a href="https://github.com/lucifer01430?tab=followers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/followers/lucifer01430?style=for-the-badge&amp;color=2457ed&amp;labelColor=142858" alt="GitHub followers" /></a>
+  <a href="https://github.com/lucifer01430?tab=repositories&amp;sort=stargazers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/lucifer01430?style=for-the-badge&amp;color=ff982b&amp;labelColor=142858" alt="Stars earned across public repositories" /></a>
 </p>
 
-*From localhost to your domain.* &nbsp; [Harsh Pandey ↗](https://lucifer01430.github.io/Portfolio)
+*From localhost to your domain.* &nbsp; <a href="https://lucifer01430.github.io/Portfolio" target="_blank" rel="noopener noreferrer">Harsh Pandey ↗</a>
 
 <img src="./assets/wave.svg" width="100%" alt="" />
 
