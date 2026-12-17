@@ -82,7 +82,7 @@ Try changing the second request ID to `request-02`. You’ll get two saved messa
 ## <img src="./assets/activity.svg" width="27" align="center" alt="" /> GitHub activity
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=lucifer01430&amp;show_icons=true&amp;hide_rank=true&amp;custom_title=GitHub%20stats&amp;disable_animations=true&amp;bg_color=ffffff&amp;title_color=204ed4&amp;icon_color=2863ff&amp;text_color=192c51&amp;border_color=cdddf9&amp;border_radius=14&amp;card_width=390" alt="Harsh Pandey's GitHub stats" width="390" />
+  <img src="https://github-readme-stats.vercel.app/api?username=lucifer01430&amp;show_icons=true&amp;commits_year=2026&amp;hide=contribs&amp;line_height=31&amp;hide_rank=true&amp;custom_title=GitHub%20stats&amp;disable_animations=true&amp;bg_color=ffffff&amp;title_color=204ed4&amp;icon_color=2863ff&amp;text_color=192c51&amp;border_color=cdddf9&amp;border_radius=14&amp;card_width=390" alt="Harsh Pandey’s commits in 2026 and all-time stars, pull requests and issues" width="390" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucifer01430&amp;layout=compact&amp;custom_title=Most%20used%20languages&amp;disable_animations=true&amp;bg_color=ffffff&amp;title_color=204ed4&amp;text_color=192c51&amp;border_color=cdddf9&amp;border_radius=14&amp;card_width=320" alt="Most used languages in my public repositories" width="378" />
 </p>
 
