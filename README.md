@@ -42,8 +42,8 @@ I work on everything from responsive layouts to the Linux servers behind them.
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,django,php,mysql,sqlite,linux,git,html,css,js,bootstrap,jquery,github,vscode&amp;perline=7&amp;theme=dark" />
-  <img src="https://skillicons.dev/icons?i=py,django,php,mysql,sqlite,linux,git,html,css,js,bootstrap,jquery,github,vscode&amp;perline=7&amp;theme=light" width="450" alt="Python, Django, PHP, MySQL, SQLite, Linux, Git, HTML, CSS, JavaScript, Bootstrap, jQuery, GitHub and VS Code" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cdjango%2Cphp%2Cmysql%2Csqlite%2Clinux%2Cgit%2Chtml%2Ccss%2Cjs%2Cbootstrap%2Cjquery%2Cgithub%2Cvscode&amp;perline=7&amp;theme=dark" />
+  <img src="https://skillicons.dev/icons?i=py%2Cdjango%2Cphp%2Cmysql%2Csqlite%2Clinux%2Cgit%2Chtml%2Ccss%2Cjs%2Cbootstrap%2Cjquery%2Cgithub%2Cvscode&amp;perline=7&amp;theme=light" width="450" alt="Python, Django, PHP, MySQL, SQLite, Linux, Git, HTML, CSS, JavaScript, Bootstrap, jQuery, GitHub and VS Code" />
 </picture>
 </p>
 
