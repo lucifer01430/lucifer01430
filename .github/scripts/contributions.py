@@ -18,22 +18,29 @@ def render(html, year):
     if sum(months) != total:
         raise ValueError("Incomplete calendar, keeping the last verified card")
 
-    bars = []
-    for i, value in enumerate(months):
-        x = 30 + 30 * i
-        height = max(3, round(54 * value / max(1, max(months))))
-        color = "#e5edff" if not value else "#2457ed" if value == max(months) else "#80aaff"
-        bars.append(f'<rect x="{x-9}" y="{158-height}" width="18" height="{height}" rx="3" fill="{color}"/>'
-                    f'<text x="{x}" y="178" font-size="11" text-anchor="middle">{calendar.month_abbr[i+1]}</text>')
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="390" height="201" viewBox="0 0 390 201">
+    # Scale the monthly plot to the busiest month, leaving room for value labels.
+    points = [(325 + 43 * i, 155 - round(94 * count / max(1, max(months))))
+              for i, count in enumerate(months)]
+    line = " ".join(f"{x},{y}" for x, y in points)
+    labels = []
+    for i, (x, y) in enumerate(points):
+        labels.append(f'<circle cx="{x}" cy="{y}" r="4" fill="#2457ed" stroke="white" stroke-width="2"/>'
+                      f'<text x="{x}" y="{y-11}" font-weight="bold">{months[i]}</text>'
+                      f'<text x="{x}" y="183">{calendar.month_abbr[i+1]}</text>')
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="208" viewBox="0 0 840 208">
 <title>{total:,} contributions in {year}</title>
-<rect x=".5" y=".5" width="389" height="200" rx="14" fill="white" stroke="#cdddf9"/>
+<defs><linearGradient id="area" x2="0" y2="1">
+<stop stop-color="#6898ff" stop-opacity=".62"/><stop offset="1" stop-color="#eef4ff"/>
+</linearGradient></defs>
+<rect x="1" y="1" width="838" height="206" rx="16" fill="white" stroke="#cdddf9" stroke-width="2"/>
 <g font-family="Arial,sans-serif" fill="#192c51">
-<text x="22" y="35" font-size="19" font-weight="bold" fill="#204ed4">GitHub contributions</text>
-<rect x="307" y="14" width="61" height="29" rx="9" fill="#edf3ff"/>
-<text x="337" y="34" font-size="16" font-weight="bold" fill="#204ed4" text-anchor="middle">{year}</text>
-<text x="20" y="87" font-size="46" font-weight="bold">{total:,}</text>
-{chr(10).join(bars)}
+<text x="30" y="52" font-size="20" font-weight="bold" fill="#204ed4">Contributions in {year}</text>
+<text x="28" y="123" font-size="62" font-weight="bold">{total:,}</text>
+<text x="30" y="165" font-size="18" fill="#465a80">@lucifer01430</text>
+<path d="M282 28V180" stroke="#cdddf9"/>
+<path d="M325 155 L{line} L798 155Z" fill="url(#area)"/>
+<polyline points="{line}" fill="none" stroke="#2457ed" stroke-width="3" stroke-linejoin="round"/>
+<g font-size="14" text-anchor="middle">{chr(10).join(labels)}</g>
 </g></svg>
 """
 
