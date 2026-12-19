@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://lucifer01430.github.io/Portfolio" target="_blank" rel="noopener noreferrer">
-  <img src="./assets/harsh-lanyard.svg" width="100%" alt="Harsh Pandey · Full Stack Web Developer · @lucifer01430" />
+  <img src="./assets/harsh-lanyard.svg" width="100%" alt="Harsh Pandey’s portfolio — business websites, custom web apps, SaaS platforms, CRM dashboards, redesigns, on-page SEO and hosting setup" />
 </a>
 
 <p>
